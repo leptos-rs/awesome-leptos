@@ -234,3 +234,6 @@ full-stack web applications using Rust.
   a walkable Three.js mountain temple. Built with Leptos SSR, Axum, and
   PostgreSQL.
 - [wymmo.com](https://wymmo.com), [wymmo.cards](https://wymmo.cards), [wymmo.dev](https://wymmo.dev) : Full rusty fledged french real estate portal & services, built with Rust from back to front, SSR/CSR with leptos, Rust (axum, sqlx ...) everywhere in the backend.
+- [pranavdhabale.vercel.app](https://pranavdhabale.vercel.app) Portfolio as a 3D
+  desk in Mumbai with a working computer. Built with Leptos CSR and its own
+  WebGL2 renderer.
